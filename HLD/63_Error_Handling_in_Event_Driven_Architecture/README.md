@@ -109,4 +109,4 @@ Order Placed → Payment Charged → Inventory Reserved → [FAIL: Shipping]
 - **Every consumer must be idempotent** — at-least-once delivery is the default; duplicates will arrive
 - **DLQ is not optional** — no DLQ means poison messages silently halt your consumers
 - **Circuit breaker = fail fast** — better to reject requests immediately than queue them against a dead service
-- **Compensating ≠ rollback** — you cannot undo a sent email; design compensating actions carefully.
+- **Compensating ≠ rollback** — you cannot undo a sent email; design compensating actions carefully...
